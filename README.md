@@ -28,11 +28,11 @@
 
 ### 002 · Y-20B 鲲鹏
 
-[![Y-20B 鲲鹏：蓝天中的运输机模型](works/y-20b/images/cover.jpg)](works/y-20b/README.md)
+[![运-20B 20343 号机 V2 九宫格，展示飞行与停机姿态、座舱、尾号和起落架](works/y-20b/images/y20b-20343-v2-grid.jpg)](works/y-20b/README.md)
 
-**航空模型 / 1:300 / 数字模型与渲染展示**
+**航空模型 / 1:300 静态模型与 20343 号机 V2 动态模型**
 
-把大型运输机的体量感收进掌心：四台发动机、宽阔主翼与 T 形尾翼，以及反复调整的翼身过渡与驾驶舱细节。
+从飞行时收起起落架的侧影，到停机时承托机身的多轮轮组，V2 九宫格把两种姿态放在一起。座舱窗线、四台发动机短舱和垂尾上的 20343 尾号，在近景里都能看清。
 
 [查看作品介绍与完整图集 →](works/y-20b/README.md)
 
@@ -57,6 +57,16 @@ A Y-20B-derived early warning aircraft model, shaped around its circular radome,
 从多面球壳、环形腰带，到铭牌、传感器与四组可展开天线：对照历史照片逐步重建细节，再通过三维模拟软件近距离观察结构与动作。
 
 [查看作品介绍与截图 →](works/dongfanghong-1/README.md)
+
+### 005 · 雅克迪斯号
+
+[![雅克迪斯号模型九宫格，中央是飞行闭合姿态，周围展示机库、前履带、主炮、斜尾翼和舰尾喷口](works/artdessei/images/artdessei-grid.jpg)](works/artdessei/README.md)
+
+**特摄载具 / Blender / 250 mm 可动模型**
+
+以《迪迦奥特曼》的拍摄道具为参考，在 Blender 中重建了 250 mm 长的雅克迪斯号。飞行时，两侧主翼连同翼根平放，前履带向后翻收。进入地面待机姿态，主翼整组翻起，后履带随翼根转到下方，斜尾翼也沿塔身收低。
+
+[查看作品介绍与机构细节 →](works/artdessei/README.md)
 
 ---
 
