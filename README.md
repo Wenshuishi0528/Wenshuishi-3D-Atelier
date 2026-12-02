@@ -60,7 +60,7 @@ A Y-20B-derived early warning aircraft model, shaped around its circular radome,
 
 ### 005 · 雅克迪斯号
 
-[![雅克迪斯号模型九宫格，中央是飞行闭合姿态，周围展示机库、前履带、主炮、斜尾翼和舰尾喷口](works/artdessei/images/artdessei-grid.jpg)](works/artdessei/README.md)
+[![雅克迪斯号模型九宫格，中央是飞行闭合姿态，周围展示机库、舰腹全貌、主炮、斜尾翼和舰尾喷口](works/artdessei/images/artdessei-grid.jpg)](works/artdessei/README.md)
 
 **特摄载具 / Blender / 250 mm 可动模型**
 
